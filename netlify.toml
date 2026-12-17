@@ -1,0 +1,4 @@
+# Le site est le dossier lui-même ; la vérification des abonnements est dans « fonctions ».
+[build]
+  publish = "."
+  functions = "fonctions"

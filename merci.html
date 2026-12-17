@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0a07">
+<meta name="robots" content="noindex">
+<title>Merci, Luciole</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="tete"><a class="logo" href="/"><img src="logo.png" alt="" width="36" height="36">Luciole</a></header>
+<main>
+  <section class="merci">
+    <h1 id="titre">Vérification du paiement…</h1>
+    <div id="suite" hidden>
+      <p class="chapo">Copie ce code, puis colle-le dans Luciole : <strong>Forfaits</strong>, en bas de la page, <strong>Activer</strong>.</p>
+      <p class="code"><code id="code"></code><button type="button" class="principal" id="copier">Copier</button></p>
+      <p class="note">Garde-le précieusement : il marche sur 3 PC, et il sert aussi à gérer ou résilier ton abonnement depuis l'application.</p>
+      <p class="actions"><a class="discret" data-lien="telecharger" data-texte="Télécharger Luciole">Télécharger Luciole</a></p>
+    </div>
+    <p id="souci" class="note" hidden></p>
+  </section>
+</main>
+<script src="liens.js"></script>
+<script src="merci.js"></script>
+</body>
+</html>

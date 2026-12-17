@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0a07">
+<meta name="description" content="Luciole monte tes vidéos à partir d'une phrase : coupes, sous-titres, zooms, musique et bruitages. Application gratuite à essayer sur Windows.">
+<title>Luciole, l'agent qui monte tes vidéos</title>
+<link rel="icon" href="logo.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="lucioles" aria-hidden="true"></canvas>
+
+<header class="tete">
+  <a class="logo" href="#haut"><img src="logo.png" alt="" width="36" height="36">Luciole</a>
+  <nav aria-label="Sections">
+    <a href="#exemple">Exemple</a>
+    <a href="#telecharger">Télécharger</a>
+    <a href="#forfaits">Forfaits</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main id="haut">
+  <section class="accueil">
+    <div>
+      <p class="etat">Application Windows, 15 crédits offerts</p>
+      <h1>L'agent qui monte tes vidéos pendant que tu crées</h1>
+      <p class="chapo">Donne-lui ta vidéo brute et dis ce que tu veux. Il coupe, cadre, sous-titre et te rend un montage fini.</p>
+      <p class="actions"><a class="principal" data-lien="telecharger" data-texte="Télécharger Luciole">Télécharger Luciole</a><a class="discret" href="#exemple">Voir un exemple</a></p>
+    </div>
+    <img class="insecte" src="luciole.webp" alt="Une luciole lumineuse posée sur une tige, au-dessus des lettres AI" width="420" height="420">
+  </section>
+
+  <section id="exemple" class="exemple">
+    <h2>Tu écris une phrase, il en fait un montage</h2>
+    <div class="etabli">
+      <div class="demande">
+        <div class="choix" role="group" aria-label="Choisir un exemple">
+          <button type="button" aria-pressed="true">Gaming</button>
+          <button type="button" aria-pressed="false">Vlog</button>
+          <button type="button" aria-pressed="false">Tuto</button>
+        </div>
+        <p class="etiquette">Ce que tu veux</p>
+        <p class="phrase" id="phrase">Montage Fortnite de 30 secondes, une intro « LE CLUTCH », des mèmes, des emojis et une musique forte</p>
+      </div>
+      <div class="resultat" aria-live="polite">
+        <p class="etiquette">Ce que fait Luciole</p>
+        <ul id="liste">
+          <li>Garde les moments forts et vise 30 secondes</li>
+          <li>Ouvre sur une intro animée « LE CLUTCH »</li>
+          <li>Fige l'image et ajoute un bruitage sur les réactions</li>
+          <li>Place des emojis au bon moment</li>
+          <li>Met une musique gaming, volume fort</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">À la fin de chaque montage, la même liste te montre ce qui a été fait, et ce qui n'a pas pu l'être.</p>
+  </section>
+
+  <section class="etapes">
+    <h2>De la vidéo brute au montage fini</h2>
+    <ol>
+      <li><h3>Dépose ta vidéo</h3><p>Le montage se fait sur ton PC, dans l'application Windows.</p></li>
+      <li><h3>Dis ce que tu veux</h3><p>Format court ou long, style, textes, moments à garder ou à couper. Tu peux aussi le laisser choisir.</p></li>
+      <li><h3>Regarde et corrige</h3><p>Un détail à changer ? Dis-le. Il retient tes goûts pour les vidéos suivantes.</p></li>
+    </ol>
+  </section>
+
+  <section class="aussi">
+    <div>
+      <h2>Et entre deux vidéos, il répond à tes questions</h2>
+      <p>Idées, accroches, scripts, titres, ou simple discussion : l'onglet Créer est là pour ça, en français, en anglais et en espagnol.</p>
+    </div>
+    <div class="bulles">
+      <p class="toi">3 accroches pour un Short Fortnite</p>
+      <p class="lui">« Tu crois que tu maîtrises le mouvement ? Regarde ça. »<br>« Le meilleur clutch que tu verras aujourd'hui. »<br>« Ce move te fera gagner tous tes combats. T'es prêt ? »</p>
+    </div>
+  </section>
+
+  <section id="telecharger" class="telecharger">
+    <div>
+      <h2>Essaie Luciole gratuitement</h2>
+      <p class="chapo">Pas de compte à créer. Tu installes, tu déposes ta vidéo, tu dis ce que tu veux. Tes vidéos et tes conversations restent sur ton PC.</p>
+      <p class="actions"><a class="principal" data-lien="telecharger" data-texte="Télécharger pour Windows">Télécharger pour Windows</a></p>
+    </div>
+    <dl>
+      <div><dt>Système</dt><dd>Windows 10 ou 11, 64 bits</dd></div>
+      <div><dt>Téléchargement</dt><dd>Environ 900 Mo</dd></div>
+      <div><dt>Mini IA, au choix</dt><dd>3,1 Go de plus, 8 Go de mémoire conseillés</dd></div>
+      <div><dt>Avertissement Windows</dt><dd>L'application n'est pas encore signée. Clique sur « Informations complémentaires », puis « Exécuter quand même ».</dd></div>
+    </dl>
+  </section>
+
+  <section id="forfaits">
+    <h2>Des crédits pour tes vidéos</h2>
+    <p class="chapo">1 crédit donne 1 minute de vidéo finie en 1080p, en format court comme en format long. Un montage coûte au moins 2 crédits.</p>
+    <div class="grille">
+      <article>
+        <h3>Gratuit</h3>
+        <p class="prix">0 €</p>
+        <ul><li>15 crédits offerts, une seule fois</li><li>Qualité 1080p</li><li>2 projets</li></ul>
+        <p class="choisir"><a class="discret" data-lien="telecharger" data-texte="Télécharger">Télécharger</a></p>
+      </article>
+      <article class="avant">
+        <h3>Pro</h3>
+        <p class="prix">19 € <small>par mois</small></p>
+        <ul><li>300 crédits par mois</li><li>Qualité 1080p et 1440p</li><li>Projets illimités</li></ul>
+        <p class="choisir"><a class="principal" data-lien="pro" data-texte="Choisir Pro">Choisir Pro</a></p>
+      </article>
+      <article>
+        <h3>Max Ultra</h3>
+        <p class="prix">79 € <small>par mois</small></p>
+        <ul><li>1 400 crédits par mois</li><li>Qualité jusqu'en 4K</li><li>Projets illimités</li></ul>
+        <p class="choisir"><a class="discret" data-lien="ultra" data-texte="Choisir Max Ultra">Choisir Max Ultra</a></p>
+      </article>
+    </div>
+    <p class="note">Une minute finie coûte 2 crédits en 1440p et 2,8 crédits en 4K. Les questions posées à l'agent utilisent aussi un peu de crédits. Le paiement se fait chez Stripe. Juste après, une page te donne un code à coller dans l'application. Abonnement sans engagement, résiliable depuis l'application.</p>
+  </section>
+
+  <section id="questions" class="questions">
+    <h2>Questions</h2>
+    <details><summary>Est-ce que Luciole comprend tout ce que j'écris ?</summary><p>Elle suit les consignes courantes : durée, moments à garder ou à couper, textes, sous-titres, mèmes, musique. Une phrase trop compliquée peut lui échapper. À la fin, une liste te montre ce qui a été suivi.</p></details>
+    <details><summary>Comment résilier ?</summary><p>Depuis l'application, dans les forfaits, avec « Gérer l'abonnement ». Tu gardes ton forfait jusqu'à la fin de la période payée.</p></details>
+    <details><summary>Faut-il internet ?</summary><p>Non pour monter une vidéo. Il en faut pour installer la mini IA, et pour vérifier un forfait payant au moins une fois par semaine.</p></details>
+    <details><summary>Est-ce que ça marche sur Mac ou sur téléphone ?</summary><p>Non. Le montage se fait dans une application pour Windows.</p></details>
+    <details><summary>Est-ce que je dois savoir monter ?</summary><p>Non. Tu dis ce que tu veux avec tes mots, et tu regardes le résultat.</p></details>
+    <details><summary>La musique est-elle libre de droits ?</summary><p>Les musiques fournies demandent un crédit dans la description de ta vidéo. Luciole te donne le texte à coller.</p></details>
+  </section>
+</main>
+
+<footer class="pied"><span class="logo"><img src="logo.png" alt="" width="28" height="28">Luciole</span><span>Agent de montage vidéo par intelligence artificielle. Il peut se tromper : regarde ta vidéo avant de la publier.</span></footer>
+<script src="liens.js"></script>
+<script src="vitrine.js"></script>
+</body>
+</html>
